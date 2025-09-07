@@ -9,8 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@composio/core": "^0.1.48",
+    "@composio/core": "^0.1.50",
     "@modelcontextprotocol/sdk": "^1.17.5",
+    "composio-core": "^0.5.39",
     "next": "15.5.2",
     "react": "19.1.0",
     "react-dom": "19.1.0"
